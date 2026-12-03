@@ -1,6 +1,6 @@
 [
   {
-    "num": "01 / 03",
+    "num": "01 / 04",
     "name": "FC 360",
     "status": "Комиссионный",
     "price": "1 999 000 ₽",
@@ -9,7 +9,7 @@
     "alt": "FC 360 Комиссионный"
   },
   {
-    "num": "02 / 03",
+    "num": "02 / 04",
     "name": "FC 360",
     "status": "Комиссионный",
     "price": "2 100 000 ₽",
@@ -18,12 +18,21 @@
     "alt": "FC 360 Комиссионный"
   },
   {
-    "num": "03 / 03",
+    "num": "03 / 04",
     "name": "FC 360",
     "status": "Новый",
     "price": "1 900 000 ₽",
     "href": "https://familycampers.ru/nalichie/fc360-300ah/",
     "img": "assets/img/stock/fc360-300ah-cover-2.webp",
     "alt": "FC 360 — новый, в наличии"
+  },
+  {
+    "num": "04 / 04",
+    "name": "FC 360",
+    "status": "Новый",
+    "price": "1 950 000 ₽",
+    "href": "https://familycampers.ru/nalichie/fc360-knott/",
+    "img": "assets/img/stock/fc360-knott-cover.webp",
+    "alt": "FC 360 — авторская оклейка, подвеска Knott"
   }
 ]
