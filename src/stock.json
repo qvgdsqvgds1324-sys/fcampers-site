@@ -6,7 +6,8 @@
     "price": "1 999 000 ₽",
     "href": "https://familycampers.ru/fc360-900km/",
     "img": "assets/img/stock/stock-2.webp",
-    "alt": "FC 360 Комиссионный"
+    "alt": "FC 360 Комиссионный",
+    "year": "2026"
   },
   {
     "num": "02 / 04",
@@ -15,7 +16,8 @@
     "price": "1 950 000 ₽",
     "href": "https://familycampers.ru/fc360-komission/",
     "img": "assets/img/stock/stock-3.webp",
-    "alt": "FC 360 Комиссионный"
+    "alt": "FC 360 Комиссионный",
+    "year": "2025"
   },
   {
     "num": "03 / 04",
@@ -24,7 +26,8 @@
     "price": "1 900 000 ₽",
     "href": "https://familycampers.ru/nalichie/fc360-300ah/",
     "img": "assets/img/stock/fc360-300ah-cover-2.webp",
-    "alt": "FC 360 — новый, в наличии"
+    "alt": "FC 360 — новый, в наличии",
+    "year": "2026"
   },
   {
     "num": "04 / 04",
@@ -33,6 +36,7 @@
     "price": "1 950 000 ₽",
     "href": "https://familycampers.ru/nalichie/fc360-knott/",
     "img": "assets/img/stock/fc360-knott-cover.webp",
-    "alt": "FC 360 — авторская оклейка, подвеска Knott"
+    "alt": "FC 360 — авторская оклейка, подвеска Knott",
+    "year": "2025"
   }
 ]
