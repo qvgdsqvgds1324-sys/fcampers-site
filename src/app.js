@@ -121,13 +121,15 @@ if (form) {
     if (btn) { btn.disabled = true; btn.textContent = "Отправляем…"; }
 
     const utm = (window.fcUtm && window.fcUtm()) || {};
+    const formTitle = form.dataset.title || "Заявка с сайта (главная)";
+    const formGoal = form.dataset.goal || "form_lead_main";
     const src = ["Сайт fcampers — главная", utm.LANDING ? "страница: " + utm.LANDING : ""]
       .filter(Boolean).join(" | ");
 
     const payload = {
       type: "lead",
       fields: {
-        TITLE: "Заявка с сайта (главная)",
+        TITLE: formTitle,
         NAME: name,
         PHONE: [{ VALUE: phone, VALUE_TYPE: "WORK" }],
         COMMENTS: comment || "—",
@@ -141,7 +143,7 @@ if (form) {
         EMAIL: [{ VALUE: "familycampers@ya.ru", VALUE_TYPE: "WORK" }],
       },
       tg_text: [
-        "Новая заявка с сайта (главная)",
+        "Новая заявка с сайта (" + formTitle + ")",
         "",
         `Имя: ${name}`,
         `Телефон: ${phone}`,
@@ -170,7 +172,7 @@ if (form) {
     if (btn) { btn.disabled = false; btn.textContent = prev; }
 
     if (sent) {
-      if (window.fcGoal) window.fcGoal("form_lead_main");
+      if (window.fcGoal) window.fcGoal(formGoal);
       form.reset();
       show(okBox, "Заявка отправлена. Свяжемся в рабочее время.");
     } else {

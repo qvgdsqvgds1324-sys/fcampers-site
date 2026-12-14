@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="ru" data-theme="fcampers">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Аренда караванов как бизнес — экономика проекта и окупаемость от 2,6 лет — FCampers</title>
+  <link rel="canonical" href="https://familycampers.ru/b2b/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="FCampers">
+  <meta property="og:title" content="Аренда караванов как бизнес — экономика проекта FCampers">
+  <meta property="og:description" content="Парк из 6 караванов, сезон апрель–сентябрь, загрузка 80%, окупаемость 2,6 года. Посчитайте доход под свой парк в онлайн-калькуляторе.">
+  <meta property="og:url" content="https://familycampers.ru/b2b/">
+  <meta property="og:image" content="https://familycampers.ru/assets/img/og-3.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Аренда караванов как бизнес — экономика проекта FCampers">
+  <meta name="twitter:description" content="Парк из 6 караванов, сезон апрель–сентябрь, загрузка 80%, окупаемость 2,6 года. Посчитайте доход под свой парк в онлайн-калькуляторе.">
+  <meta name="twitter:image" content="https://familycampers.ru/assets/img/og-3.jpg">
+  <meta name="description" content="Экономика проекта «Аренда»: парк из 6 караванов, сезон 6 месяцев, средняя загрузка 80%, окупаемость 2,6 года. Онлайн-калькулятор дохода для арендного бизнеса.">
+  <link rel="icon" href="../assets/img/logo.png">
+  <link rel="stylesheet" href="../assets/build/app.css?v=8949d04b">
+  <style>
+    .b2b-kpi { border: 1px solid rgba(255,255,255,.14); background: rgba(255,255,255,.06); border-radius: 18px; padding: 18px 20px; }
+    .b2b-kpi__num { display: block; font-size: 1.45rem; font-weight: 800; line-height: 1.2; }
+    .b2b-kpi__label { display: block; margin-top: 6px; font-size: .8rem; color: rgba(255,255,255,.65); line-height: 1.4; }
+    .eco-card { background: #fff; border: 1px solid #e3e6e8; border-radius: 20px; padding: 24px; }
+    .eco-bar { margin-top: 18px; }
+    .eco-bar__head { display: flex; justify-content: space-between; gap: 12px; font-size: .9rem; margin-bottom: 6px; }
+    .eco-bar__track { height: 12px; border-radius: 999px; background: #f1f5fa; overflow: hidden; }
+    .eco-bar__fill { height: 100%; border-radius: 999px; background: linear-gradient(90deg, #db1663, #c71c57); }
+    .eco-bar__fill--muted { background: #b7c0cb; }
+    .eco-table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+    .eco-table th, .eco-table td { padding: 10px 0; border-bottom: 1px solid #e9edf1; vertical-align: top; }
+    .eco-table th { text-align: left; font-weight: 600; color: #5f6b79; }
+    .eco-table td { text-align: right; font-weight: 700; white-space: nowrap; }
+    .eco-table tr:last-child th, .eco-table tr:last-child td { border-bottom: 0; }
+    .calc { background: #fff; border: 1px solid #e3e6e8; border-radius: 24px; padding: 26px; box-shadow: 0 18px 40px rgba(8,24,43,.06); }
+    .calc-grid { display: grid; gap: 28px; }
+    @media (min-width: 960px) { .calc-grid { grid-template-columns: 1.05fr .95fr; align-items: start; } }
+    .calc-row { margin-top: 18px; }
+    .calc-row__head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; font-size: .9rem; font-weight: 600; }
+    .calc-row__val { color: #db1663; font-weight: 800; white-space: nowrap; }
+    .calc-row input[type="range"] { width: 100%; margin-top: 8px; accent-color: #db1663; }
+    .calc-out { background: #08182b; color: #fff; border-radius: 20px; padding: 26px; }
+    .calc-out__label { font-size: .82rem; text-transform: uppercase; letter-spacing: .12em; color: rgba(255,255,255,.55); }
+    .calc-out__big { font-size: clamp(1.8rem, 4vw, 2.4rem); font-weight: 800; margin-top: 6px; }
+    .calc-out__row { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,.1); font-size: .92rem; }
+    .calc-out__row:last-child { border-bottom: 0; }
+    .calc-out__row span:last-child { font-weight: 700; }
+    .calc-scale { margin-top: 18px; }
+    .calc-scale__track { height: 10px; border-radius: 999px; background: rgba(255,255,255,.14); overflow: hidden; }
+    .calc-scale__fill { height: 100%; border-radius: 999px; background: #db1663; width: 52%; }
+    .b2b-steps { counter-reset: b2b; display: grid; gap: 16px; }
+    @media (min-width: 760px) { .b2b-steps { grid-template-columns: repeat(2, 1fr); } }
+    .b2b-step { position: relative; padding-left: 52px; }
+    .b2b-step::before { counter-increment: b2b; content: counter(b2b); position: absolute; left: 0; top: 0; width: 36px; height: 36px; border-radius: 999px; background: #fdeef3; color: #c71c57; display: flex; align-items: center; justify-content: center; font-weight: 800; }
+  </style>
+<!-- Yandex.Metrika counter -->
+<script>
+  (function (m, e, t, r, i, k, a) {
+    m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+    m[i].l = 1 * new Date();
+    for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) { return; } }
+    k = e.createElement(t); a = e.getElementsByTagName(t)[0]; k.async = 1; k.src = r; a.parentNode.insertBefore(k, a);
+  })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+  ym(104832460, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true, webvisor: true });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/104832460" style="position:absolute; left:-9999px;" alt=""></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<script src="../assets/js/track.js" defer></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="container-x flex items-center gap-6 py-3">
+    <a href="../" class="flex items-center gap-2 shrink-0" aria-label="FCampers — на главную">
+      <img src="../assets/img/logo.png" alt="FCampers" class="h-8 w-auto" width="840" height="188">
+    </a>
+    <nav class="hidden xl:flex items-center gap-6 ml-2" aria-label="Основная навигация">
+      <a class="nav-link" href="../#series">Серии</a>
+      <a class="nav-link" href="../nalichie/">Прицепы в наличии</a>
+      <a class="nav-link text-primary" href="./">B2B</a>
+      <a class="nav-link" href="../#features">Преимущества</a>
+      <a class="nav-link" href="../#steps">Как заказать</a>
+      <a class="nav-link" href="../#gallery">Галерея</a>
+      <a class="nav-link" href="../#faq">Вопросы</a>
+      <a class="nav-link" href="../#lead">Контакты</a>
+    </nav>
+    <div class="ml-auto flex items-center gap-3">
+      <a class="hidden xl:block text-sm font-semibold text-navy" href="tel:+74996382405">+7 (499) 638-24-05</a>
+      <a class="btn btn-primary btn-sm rounded-xl hidden sm:inline-flex" href="../configurator/">
+        <span class="hidden sm:inline">Собрать конфигурацию</span>
+        <span class="sm:hidden">Конфигуратор</span>
+      </a>
+      <button id="burger" class="btn btn-ghost btn-sm xl:hidden" aria-label="Меню" aria-expanded="false" aria-controls="mobileMenu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobileMenu" class="mobile-menu xl:hidden border-t border-base-300 bg-white" hidden>
+    <nav class="container-x py-4 grid gap-2" aria-label="Мобильная навигация">
+      <a class="py-2 font-semibold" href="../#series">Серии</a>
+      <a class="py-2 font-semibold" href="../nalichie/">Прицепы в наличии</a>
+      <a class="py-2 font-semibold text-primary" href="./">B2B — аренда</a>
+      <a class="py-2 font-semibold" href="../#features">Преимущества</a>
+      <a class="py-2 font-semibold" href="../#steps">Как заказать</a>
+      <a class="py-2 font-semibold" href="../#gallery">Галерея</a>
+      <a class="py-2 font-semibold" href="../#faq">Вопросы</a>
+      <a class="py-2 font-semibold" href="../#lead">Контакты</a>
+      <a class="btn btn-primary mt-2" href="../configurator/">Собрать конфигурацию</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero-dark">
+    <div class="container-x py-12 lg:py-16">
+      <nav class="text-sm text-white/60 mb-6" aria-label="Хлебные крошки">
+        <a class="link link-hover" href="../">Главная</a> /
+        <span class="text-white/85 font-semibold">B2B — аренда караванов</span>
+      </nav>
+      <span class="eyebrow text-white/70">B2B · арендный бизнес</span>
+      <h1 class="h1-fluid mt-4 font-extrabold tracking-tight max-w-4xl">Караваны как источник дохода</h1>
+      <p class="mt-5 text-white/80 text-lg max-w-2xl">
+        Экономика проекта «Аренда»: парк из 6 прицепов, сезон с апреля по сентябрь и средняя загрузка 80%.
+        Показываем, как вложения в парк превращаются в сезонный доход, — и даём калькулятор, чтобы посчитать под свой масштаб.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a class="btn btn-primary btn-lg rounded-xl" href="#calc">Посчитать под свой парк</a>
+        <a class="btn btn-outline btn-lg rounded-xl text-white border-white/40 hover:bg-white hover:text-navy" href="#lead">Получить расчёт</a>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-10">
+        <div class="b2b-kpi">
+          <span class="b2b-kpi__num">13 500 000 ₽</span>
+          <span class="b2b-kpi__label">стоимость парка из 6 прицепов в комплектации «Аренда»</span>
+        </div>
+        <div class="b2b-kpi">
+          <span class="b2b-kpi__num">5 160 960 ₽</span>
+          <span class="b2b-kpi__label">доход за сезон после загрузки 80% и брокериджа 20%</span>
+        </div>
+        <div class="b2b-kpi">
+          <span class="b2b-kpi__num">2,6 года</span>
+          <span class="b2b-kpi__label">срок окупаемости вложений</span>
+        </div>
+        <div class="b2b-kpi">
+          <span class="b2b-kpi__num">3,1 года</span>
+          <span class="b2b-kpi__label">дисконтированный срок окупаемости</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЭКОНОМИКА -->
+  <section class="section bg-sand">
+    <div class="container-x">
+      <div class="max-w-2xl">
+        <span class="eyebrow">Экономика проекта «Аренда»</span>
+        <h2 class="section-title mt-2">Как считается доход за сезон</h2>
+        <p class="text-muted mt-3">Базовый сценарий — 6 прицепов, сезон 6 месяцев (24 недели) и средняя ставка 8 000 ₽ в день за прицеп. Из выручки вычитаем недозагрузку и брокеридж.</p>
+      </div>
+      <div class="grid lg:grid-cols-[0.95fr_1.05fr] gap-6 mt-10">
+        <div class="eco-card">
+          <h3 class="text-xl font-extrabold">Откуда берётся доход</h3>
+          <p class="text-sm text-muted mt-1">Выручка за сезон при 100% загрузке, после загрузки 80% и после брокериджа 20%.</p>
+          <div class="eco-bar">
+            <div class="eco-bar__head"><span>Выручка за сезон, 100% загрузка</span><b>8 064 000 ₽</b></div>
+            <div class="eco-bar__track"><div class="eco-bar__fill eco-bar__fill--muted" style="width:100%"></div></div>
+          </div>
+          <div class="eco-bar">
+            <div class="eco-bar__head"><span>При загрузке 80%</span><b>6 451 200 ₽</b></div>
+            <div class="eco-bar__track"><div class="eco-bar__fill eco-bar__fill--muted" style="width:80%"></div></div>
+          </div>
+          <div class="eco-bar">
+            <div class="eco-bar__head"><span>После брокериджа 20%</span><b>5 160 960 ₽</b></div>
+            <div class="eco-bar__track"><div class="eco-bar__fill" style="width:64%"></div></div>
+          </div>
+          <p class="text-xs text-muted mt-5">6 прицепов × 8 000 ₽ × 7 дней × 24 недели = 8 064 000 ₽. Загрузка 80% → 6 451 200 ₽. Брокеридж 20% → 5 160 960 ₽.</p>
+        </div>
+        <div class="eco-card">
+          <h3 class="text-xl font-extrabold">Расчёт по шагам</h3>
+          <table class="eco-table mt-4" aria-label="Экономика проекта Аренда">
+            <tbody>
+              <tr><th>Сезон</th><td>6 мес. (апрель — сентябрь)</td></tr>
+              <tr><th>Длительность сезона</th><td>24 недели</td></tr>
+              <tr><th>Аренда 1 прицепа в день</th><td>8 000 ₽</td></tr>
+              <tr><th>6 прицепов в неделю</th><td>336 000 ₽</td></tr>
+              <tr><th>Выручка за сезон</th><td>8 064 000 ₽</td></tr>
+              <tr><th>Выручка при загрузке 80%</th><td>6 451 200 ₽</td></tr>
+              <tr><th>Доход с учётом брокериджа 20%</th><td>5 160 960 ₽</td></tr>
+              <tr><th>Стоимость 6 прицепов «Аренда»</th><td>13 500 000 ₽</td></tr>
+              <tr><th>Срок окупаемости</th><td>2,6 года</td></tr>
+              <tr><th>Дисконтированный срок окупаемости</th><td>3,1 года</td></tr>
+            </tbody>
+          </table>
+          <p class="text-xs text-muted mt-4">Стоимость парка: 3 прицепа по 2 400 000 ₽ + 3 прицепа по 2 100 000 ₽. Дисконтированный срок рассчитан с коэффициентом 1,2.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- КАЛЬКУЛЯТОР -->
+  <section id="calc" class="section">
+    <div class="container-x">
+      <div class="max-w-2xl">
+        <span class="eyebrow">Калькулятор</span>
+        <h2 class="section-title mt-2">Посчитайте под свой парк</h2>
+        <p class="text-muted mt-3">Меняйте количество прицепов, ставку, длину сезона, загрузку и брокеридж — расчёт обновляется сразу. По умолчанию стоят параметры базового сценария.</p>
+      </div>
+      <div class="calc mt-8">
+        <div class="calc-grid">
+          <div>
+            <div class="calc-row">
+              <div class="calc-row__head"><label for="cCount">Прицепов в парке</label><output class="calc-row__val" id="cCountV">6</output></div>
+              <input id="cCount" type="range" min="2" max="12" step="1" value="6" aria-label="Количество прицепов">
+            </div>
+            <div class="calc-row">
+              <div class="calc-row__head"><label for="cRate">Аренда за прицеп, ₽ в день</label><output class="calc-row__val" id="cRateV">8 000 ₽</output></div>
+              <input id="cRate" type="range" min="4000" max="15000" step="500" value="8000" aria-label="Ставка аренды в день">
+            </div>
+            <div class="calc-row">
+              <div class="calc-row__head"><label for="cMonths">Сезон, месяцев</label><output class="calc-row__val" id="cMonthsV">6</output></div>
+              <input id="cMonths" type="range" min="3" max="9" step="1" value="6" aria-label="Длительность сезона в месяцах">
+            </div>
+            <div class="calc-row">
+              <div class="calc-row__head"><label for="cLoad">Средняя загрузка, %</label><output class="calc-row__val" id="cLoadV">80%</output></div>
+              <input id="cLoad" type="range" min="30" max="100" step="5" value="80" aria-label="Средняя загрузка парка">
+            </div>
+            <div class="calc-row">
+              <div class="calc-row__head"><label for="cBrok">Брокеридж, %</label><output class="calc-row__val" id="cBrokV">20%</output></div>
+              <input id="cBrok" type="range" min="0" max="30" step="5" value="20" aria-label="Брокеридж">
+            </div>
+            <div class="calc-row">
+              <div class="calc-row__head"><label for="cPrice">Средняя цена прицепа, ₽</label><output class="calc-row__val" id="cPriceV">2 250 000 ₽</output></div>
+              <input id="cPrice" type="range" min="2000000" max="2500000" step="50000" value="2250000" aria-label="Средняя цена прицепа">
+            </div>
+          </div>
+          <div class="calc-out" aria-live="polite">
+            <div class="calc-out__label">Доход за сезон</div>
+            <div class="calc-out__big" id="outIncome">5 160 960 ₽</div>
+            <div class="mt-5">
+              <div class="calc-out__row"><span>Выручка при 100% загрузке</span><span id="outGross">8 064 000 ₽</span></div>
+              <div class="calc-out__row"><span>Выручка с учётом загрузки</span><span id="outLoaded">6 451 200 ₽</span></div>
+              <div class="calc-out__row"><span>Инвестиции в парк</span><span id="outInvest">13 500 000 ₽</span></div>
+              <div class="calc-out__row"><span>Срок окупаемости</span><span id="outPayback">2,6 года</span></div>
+              <div class="calc-out__row"><span>Дисконтированный срок</span><span id="outDisc">3,1 года</span></div>
+            </div>
+            <div class="calc-scale">
+              <div class="flex justify-between text-xs text-white/50"><span>0 лет</span><span>5 лет</span></div>
+              <div class="calc-scale__track mt-2"><div class="calc-scale__fill" id="outScale"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="legal-note mt-6">Расчёт предварительный и основан на средних рыночных ставках аренды и плановой загрузке. Фактический результат зависит от региона, сезона, спроса и условий площадки. Информация на сайте не является публичной офертой или гарантией дохода.</p>
+    </div>
+  </section>
+
+  <!-- ЧТО ВХОДИТ -->
+  <section class="section bg-sand">
+    <div class="container-x grid lg:grid-cols-2 gap-8 items-start">
+      <div>
+        <span class="eyebrow">Состав парка</span>
+        <h2 class="section-title mt-2">6 прицепов в комплектации «Аренда»</h2>
+        <p class="text-muted mt-3">Базовый сценарий рассчитан на парк из 6 прицепов: три по 2 400 000 ₽ и три по 2 100 000 ₽. Итого — 13 500 000 ₽.</p>
+        <ul class="mt-6 space-y-2 text-sm">
+          <li class="flex gap-2 items-start"><svg class="mt-0.5 shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Комплектация «Аренда» — набор под прокат; состав уточняйте у менеджера.</li>
+          <li class="flex gap-2 items-start"><svg class="mt-0.5 shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Модули 280–700 см, независимая подвеска и отопление — под разные сценарии проката.</li>
+          <li class="flex gap-2 items-start"><svg class="mt-0.5 shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg>Собственное производство полного цикла — можно собрать парк под ваш формат.</li>
+        </ul>
+        <a class="btn btn-primary rounded-xl mt-7" href="../configurator/">Собрать конфигурацию</a>
+      </div>
+      <div class="eco-card">
+        <h3 class="text-xl font-extrabold">Почему это работает в сезон</h3>
+        <p class="text-sm text-muted mt-1">Сезон — 6 месяцев, с апреля по сентябрь, 24 недели. В расчёте заложены 80% загрузки и брокеридж 20% — то есть выручка уже учитывает простои и комиссию площадки.</p>
+        <div class="b2b-steps mt-6">
+          <div class="b2b-step"><b>Спрос в сезон</b><p class="text-sm text-muted mt-1">Путешествия с апреля по сентябрь — основной период аренды караванов.</p></div>
+          <div class="b2b-step"><b>Парк из 6 прицепов</b><p class="text-sm text-muted mt-1">Достаточно для старта и масштабирования под спрос.</p></div>
+          <div class="b2b-step"><b>Загрузка 80%</b><p class="text-sm text-muted mt-1">Осторожный сценарий: часть дней остаётся на простои и обслуживание.</p></div>
+          <div class="b2b-step"><b>Окупаемость 2,6 года</b><p class="text-sm text-muted mt-1">Дисконтированный срок — 3,1 года.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section">
+    <div class="container-x">
+      <div class="max-w-2xl">
+        <span class="eyebrow">Вопросы</span>
+        <h2 class="section-title mt-2">Частые вопросы о проекте «Аренда»</h2>
+      </div>
+      <div class="mt-8 grid md:grid-cols-2 gap-4">
+        <div class="collapse collapse-arrow bg-white border border-base-300 rounded-2xl">
+          <input type="checkbox" checked>
+          <div class="collapse-title font-bold">Сколько прицепов нужно для старта?</div>
+          <div class="collapse-content text-sm text-muted">Базовый расчёт — 6 прицепов. В калькуляторе можно подставить от 2 до 12 и увидеть доход и окупаемость.</div>
+        </div>
+        <div class="collapse collapse-arrow bg-white border border-base-300 rounded-2xl">
+          <input type="checkbox">
+          <div class="collapse-title font-bold">Почему загрузка 80%, а не 100%?</div>
+          <div class="collapse-content text-sm text-muted">Мы закладываем простои, обслуживание и дни без брони. 100% загрузки — оптимистичный сценарий, 80% — более осторожный.</div>
+        </div>
+        <div class="collapse collapse-arrow bg-white border border-base-300 rounded-2xl">
+          <input type="checkbox">
+          <div class="collapse-title font-bold">Что такое брокеридж 20%?</div>
+          <div class="collapse-content text-sm text-muted">Комиссия площадки или партнёра, через которую приходят клиенты. В расчёте она вычитается из выручки.</div>
+        </div>
+        <div class="collapse collapse-arrow bg-white border border-base-300 rounded-2xl">
+          <input type="checkbox">
+          <div class="collapse-title font-bold">Это гарантия дохода?</div>
+          <div class="collapse-content text-sm text-muted">Нет. Расчёт предварительный, основан на средних ставках и плановой загрузке; фактический результат зависит от региона, спроса и условий работы площадки.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEAD -->
+  <section id="lead" class="section bg-sand">
+    <div class="container-x grid lg:grid-cols-2 gap-8 lg:gap-12 items-start">
+      <div>
+        <span class="eyebrow">B2B</span>
+        <h2 class="section-title mt-2">Получите расчёт под ваш парк</h2>
+        <p class="text-muted mt-3 max-w-lg">Оставьте контакты — обсудим количество прицепов, комплектации «Аренда» и условия поставки. Ответим в рабочее время.</p>
+        <div class="mt-8 space-y-4 text-sm">
+          <div class="flex items-center gap-3">
+            <span class="feature-icon shrink-0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+            <a class="font-semibold text-navy" href="tel:+74996382405">+7 (499) 638-24-05</a>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="feature-icon shrink-0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
+            <a class="font-semibold text-navy" href="mailto:familycampers@ya.ru">familycampers@ya.ru</a>
+          </div>
+          <div class="flex items-start gap-3">
+            <span class="feature-icon shrink-0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <span class="text-muted">Московская обл., г. Красногорск, Оптический пр., 8А<br><span class="text-xs">Пн–Пт: 9:00–18:00</span></span>
+          </div>
+        </div>
+      </div>
+      <div class="lead-card">
+        <h3 class="text-xl font-extrabold">Оставить заявку</h3>
+        <p class="text-sm text-muted mt-1">Нажимая кнопку, вы соглашаетесь на обработку персональных данных.</p>
+        <form id="leadForm" class="mt-5 grid gap-3" novalidate data-title="Заявка с сайта B2B (аренда)" data-goal="form_lead_b2b">
+          <label class="form-control w-full">
+            <span class="label-text font-semibold text-sm mb-1">Имя *</span>
+            <input name="name" type="text" required autocomplete="name" class="input input-bordered w-full rounded-xl" placeholder="Как к вам обращаться">
+          </label>
+          <label class="form-control w-full">
+            <span class="label-text font-semibold text-sm mb-1">Телефон *</span>
+            <input name="phone" type="tel" required autocomplete="tel" inputmode="tel" class="input input-bordered w-full rounded-xl" placeholder="+7 (___) ___-__-__">
+          </label>
+          <label class="form-control w-full">
+            <span class="label-text font-semibold text-sm mb-1">Компания, город, сколько прицепов</span>
+            <textarea name="comment" rows="3" class="textarea textarea-bordered w-full rounded-xl" placeholder="Например: ООО «Рент», Казань, 6 прицепов"></textarea>
+          </label>
+          <label class="label cursor-pointer justify-start gap-3 items-start py-1">
+            <input type="checkbox" name="consent" required class="checkbox checkbox-primary checkbox-sm mt-0.5">
+            <span class="text-xs leading-relaxed">
+              Я даю <a class="link link-primary" href="../soglasie/" target="_blank" rel="noopener" data-consent-open aria-haspopup="dialog">согласие на обработку персональных данных</a>
+              и принимаю <a class="link link-primary" href="../politika/" target="_blank" rel="noopener">политику обработки персональных данных</a>.
+            </span>
+          </label>
+          <input type="checkbox" name="botcheck" tabindex="-1" style="display:none" aria-hidden="true">
+          <button class="btn btn-primary rounded-xl" type="submit">Отправить заявку</button>
+          <div id="formOk" class="alert alert-success text-sm rounded-xl" hidden></div>
+          <div id="formErr" class="alert alert-error text-sm rounded-xl" hidden></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="container-x py-12 grid md:grid-cols-[1.2fr_0.8fr_0.8fr] gap-8">
+    <div>
+      <img src="../assets/img/logo-white.png" alt="FCampers" class="h-8 w-auto" width="840" height="188">
+      <p class="text-sm mt-4 max-w-sm">Автодома и караваны в наличии и под заказ. Собственное производство полного цикла и индивидуальная комплектация, онлайн-конфигуратор.</p>
+    </div>
+    <div class="text-sm">
+      <div class="font-bold text-white mb-3">Реквизиты</div>
+      <p>ООО «Семейные кемперы»</p>
+      <p>ИНН 5024254758</p>
+      <p>КПП 502401001</p>
+      <p>ОГРН 1255000067574</p>
+      <p class="mt-2">Московская обл., г. Красногорск,<br>Оптический пр., 8А</p>
+    </div>
+    <div class="text-sm">
+      <div class="font-bold text-white mb-3">Контакты и документы</div>
+      <p><a href="tel:+74996382405">+7 (499) 638-24-05</a></p>
+      <p><a href="mailto:familycampers@ya.ru">familycampers@ya.ru</a></p>
+      <p class="mt-3"><a href="../politika/">Политика обработки персональных данных</a></p>
+      <p><a href="../soglasie/">Согласие на обработку персональных данных</a></p>
+      <p><a href="../usloviya/">Условия заказа и доставка</a></p>
+      <p class="mt-3"><a href="../configurator/">Конфигуратор</a></p>
+      <p><a href="../b2b/">Аренда и B2B</a></p>
+    </div>
+  </div>
+  <div class="border-t border-white/10">
+    <div class="container-x py-5 flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between text-xs text-white/50">
+      <p>© <span data-year>2026</span> FCampers. Все права защищены.</p>
+      <p>Информация на сайте не является публичной офертой.</p>
+    </div>
+  </div>
+</footer>
+
+<div id="consentModal" class="consent-modal" hidden>
+  <div class="consent-modal__box" role="dialog" aria-modal="true" aria-labelledby="consentModalTitle">
+    <button type="button" class="consent-modal__close" data-consent-close aria-label="Закрыть">×</button>
+    <h3 id="consentModalTitle">Согласие на обработку персональных данных</h3>
+    <p>Заполняя форму на сайте familycampers.ru, вы даёте свое согласие на обработку ваших персональных данных.</p>
+    <p class="text-sm text-muted">Полный текст: <a class="link link-primary" href="../soglasie/" target="_blank" rel="noopener">согласие</a> · <a class="link link-primary" href="../politika/" target="_blank" rel="noopener">политика обработки персональных данных</a></p>
+    <div class="flex flex-wrap gap-3 mt-5">
+      <button type="button" class="btn btn-primary rounded-xl" data-consent-accept>Согласен</button>
+      <button type="button" class="btn btn-outline rounded-xl" data-consent-close>Закрыть</button>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="../assets/build/app.js?v=ec527d34"></script>
+<script>
+  (function () {
+    var fmt = new Intl.NumberFormat("ru-RU");
+    function years(v) { return v.toFixed(1).replace(".", ",") + (v >= 5 ? " лет" : v >= 2 && v < 5 ? " года" : " года"); }
+    var els = {
+      count: document.getElementById("cCount"),
+      rate: document.getElementById("cRate"),
+      months: document.getElementById("cMonths"),
+      load: document.getElementById("cLoad"),
+      brok: document.getElementById("cBrok"),
+      price: document.getElementById("cPrice")
+    };
+    var out = {
+      income: document.getElementById("outIncome"),
+      gross: document.getElementById("outGross"),
+      loaded: document.getElementById("outLoaded"),
+      invest: document.getElementById("outInvest"),
+      payback: document.getElementById("outPayback"),
+      disc: document.getElementById("outDisc"),
+      scale: document.getElementById("outScale")
+    };
+    function calc() {
+      var n = +els.count.value, rate = +els.rate.value, months = +els.months.value;
+      var load = +els.load.value, brok = +els.brok.value, price = +els.price.value;
+      var weeks = months * 4;
+      var gross = n * rate * 7 * weeks;
+      var loaded = gross * load / 100;
+      var income = loaded * (1 - brok / 100);
+      var invest = n * price;
+      var payback = income > 0 ? invest / income : 0;
+      var disc = payback * 1.2;
+      document.getElementById("cCountV").textContent = n;
+      document.getElementById("cRateV").textContent = fmt.format(rate) + " ₽";
+      document.getElementById("cMonthsV").textContent = months;
+      document.getElementById("cLoadV").textContent = load + "%";
+      document.getElementById("cBrokV").textContent = brok + "%";
+      document.getElementById("cPriceV").textContent = fmt.format(price) + " ₽";
+      out.income.textContent = fmt.format(Math.round(income)) + " ₽";
+      out.gross.textContent = fmt.format(Math.round(gross)) + " ₽";
+      out.loaded.textContent = fmt.format(Math.round(loaded)) + " ₽";
+      out.invest.textContent = fmt.format(Math.round(invest)) + " ₽";
+      out.payback.textContent = years(payback);
+      out.disc.textContent = years(disc);
+      out.scale.style.width = Math.max(4, Math.min(100, payback / 5 * 100)) + "%";
+    }
+    Object.keys(els).forEach(function (k) { els[k].addEventListener("input", calc); });
+    calc();
+  })();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Сколько прицепов нужно для старта?", "acceptedAnswer": {"@type": "Answer", "text": "Базовый расчёт — 6 прицепов. В калькуляторе можно подставить от 2 до 12 и увидеть доход и окупаемость."}},
+    {"@type": "Question", "name": "Почему загрузка 80%, а не 100%?", "acceptedAnswer": {"@type": "Answer", "text": "Мы закладываем простои, обслуживание и дни без брони. 100% загрузки — оптимистичный сценарий, 80% — более осторожный."}},
+    {"@type": "Question", "name": "Что такое брокеридж 20%?", "acceptedAnswer": {"@type": "Answer", "text": "Комиссия площадки или партнёра, через которую приходят клиенты. В расчёте она вычитается из выручки."}},
+    {"@type": "Question", "name": "Это гарантия дохода?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Расчёт предварительный, основан на средних ставках и плановой загрузке; фактический результат зависит от региона, спроса и условий работы площадки."}}
+  ]
+}
+</script>
+</body>
+</html>
