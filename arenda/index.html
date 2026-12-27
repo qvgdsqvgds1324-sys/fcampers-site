@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="ru" data-theme="fcampers">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Арендный бизнес — инвестиционное предложение FCampers</title>
+  <link rel="canonical" href="https://familycampers.ru/arenda/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="FCampers">
+  <meta property="og:title" content="Арендный бизнес — инвестиционное предложение FCampers">
+  <meta property="og:description" content="Арендный бизнес на прицепах-кемперах FCampers: три точки входа от 1,8 млн ₽, подробный расчёт, примеры для 2, 4 и 6 прицепов, калькулятор и партнёр «Путник».">
+  <meta property="og:url" content="https://familycampers.ru/arenda/">
+  <meta property="og:image" content="https://familycampers.ru/assets/img/og-3.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Арендный бизнес — инвестиционное предложение FCampers">
+  <meta name="twitter:description" content="Арендный бизнес на прицепах-кемперах FCampers: три точки входа от 1,8 млн ₽, расчёт, примеры 2/4/6 прицепов и калькулятор.">
+  <meta name="twitter:image" content="https://familycampers.ru/assets/img/og-3.jpg">
+  <meta name="description" content="Арендный бизнес на прицепах-кемперах FCampers: три точки входа от 1,8 млн ₽, подробный расчёт, примеры для 2, 4 и 6 прицепов, калькулятор и партнёр «Путник».">
+  <link rel="icon" href="../assets/img/logo.png">
+  <link rel="stylesheet" href="../assets/build/app.css?v=55d4d28a">
+  <style>
+    .calc { background: #fff; border: 1px solid #e3e6e8; border-radius: 24px; padding: 26px; box-shadow: 0 18px 40px rgba(8,24,43,.06); }
+    .calc-grid { display: grid; gap: 28px; }
+    @media (min-width: 960px) { .calc-grid { grid-template-columns: 1.05fr .95fr; align-items: start; } }
+    .calc-row { margin-top: 18px; }
+    .calc-row__head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; font-size: .9rem; font-weight: 600; }
+    .calc-row__val { color: #db1663; font-weight: 800; white-space: nowrap; }
+    .calc-row input[type="range"] { width: 100%; margin-top: 8px; accent-color: #db1663; }
+    .calc-out { background: #08182b; color: #fff; border-radius: 20px; padding: 26px; }
+    .calc-out__label { font-size: .82rem; text-transform: uppercase; letter-spacing: .12em; color: rgba(255,255,255,.55); }
+    .calc-out__big { font-size: clamp(1.8rem, 4vw, 2.4rem); font-weight: 800; margin-top: 6px; }
+    .calc-out__row { display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,.1); font-size: .92rem; }
+    .calc-out__row:last-child { border-bottom: 0; }
+    .calc-out__row span:last-child { font-weight: 700; }
+    .calc-scale { margin-top: 18px; }
+    .calc-scale__track { height: 10px; border-radius: 999px; background: rgba(255,255,255,.14); overflow: hidden; }
+    .calc-scale__fill { height: 100%; border-radius: 999px; background: #db1663; width: 64%; }
+    .partner-card { display: grid; gap: 24px; background: linear-gradient(155deg, #08182b 0%, #0b2f4a 70%, #0c6470 100%); border-radius: 24px; padding: 26px; color: #fff; }
+    @media (min-width: 900px) { .partner-card { grid-template-columns: 330px 1fr; align-items: center; gap: 36px; padding: 30px 34px; } }
+    .partner-logo { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: 18px; padding: 18px 20px; display: flex; align-items: center; justify-content: center; }
+    .partner-logo img { width: 100%; max-width: 270px; height: auto; display: block; }
+    .partner-card h3 { font-size: 1.5rem; font-weight: 800; line-height: 1.2; }
+    .partner-tag { display: inline-block; background: rgba(255,157,190,.16); color: #ff9dbe; border: 1px solid rgba(255,157,190,.3); border-radius: 999px; padding: 3px 10px; font-size: 11px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; }
+    .partner-desc { color: rgba(255,255,255,.72); margin-top: 6px; font-size: .95rem; }
+    .partner-contacts { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 14px; font-size: .95rem; font-weight: 700; }
+    .partner-contacts a { color: #fff; text-decoration: underline; text-decoration-color: rgba(255,255,255,.35); text-underline-offset: 3px; }
+    .partner-card address { font-style: normal; color: rgba(255,255,255,.65); font-size: .85rem; margin-top: 12px; line-height: 1.5; }
+    .partner-maps { display: inline-flex; margin-top: 10px; color: #ff9dbe; font-weight: 700; font-size: .9rem; }
+  </style>
+  <style id="sheet-css">
+.model-sheet{background:radial-gradient(120% 55% at 100% 0%,#EAF3F8 0%,rgba(255,255,255,0) 55%),#fff}
+.model-sheet::before{content:"";position:absolute;left:0;top:0;right:0;height:1.8mm;background:linear-gradient(90deg,#0A1B2E 0%,#0C6470 55%,#DB1663 100%)}
+.model-sheet .brandbar{display:flex;justify-content:space-between;align-items:center}
+.model-sheet .brandlogo{height:6.2mm;width:auto}
+.model-sheet .brandtag{font-size:6.9pt;font-weight:800;letter-spacing:.17em;text-transform:uppercase;color:#7C8B9B}
+.model-sheet .h1{font-size:27.5pt;line-height:1.02;font-weight:800;color:#0A1B2E;letter-spacing:-.025em;margin-top:1.8mm}
+.model-sheet .h1 em{font-style:normal;color:#DB1663}
+.model-sheet .lead{font-size:9.3pt;line-height:1.42;color:#3E5063;margin-top:2mm;max-width:176mm}
+.model-sheet .offer{position:relative;overflow:hidden;background:linear-gradient(120deg,#071523 0%,#0E2B44 55%,#174866 100%);color:#fff;border-radius:3.6mm;padding:3.4mm 6.2mm 3.1mm;margin-top:2.4mm}
+.model-sheet .offer::after{content:"";position:absolute;z-index:0;right:-24mm;top:-36mm;width:86mm;height:86mm;border-radius:50%;background:radial-gradient(circle,rgba(219,22,99,.55) 0%,rgba(219,22,99,0) 68%)}
+.model-sheet .offer::before{content:"";position:absolute;left:0;top:0;bottom:0;width:1.5mm;background:linear-gradient(180deg,#DB1663,#F3A5C0)}
+.model-sheet .offer .k, .model-sheet .offer .t, .model-sheet .offer .t2{z-index:2}
+.model-sheet .offer .k{position:relative;font-size:7.1pt;font-weight:800;letter-spacing:.19em;text-transform:uppercase;color:#F3A5C0}
+.model-sheet .offer .t{position:relative;font-size:14.2pt;font-weight:800;line-height:1.22;margin-top:1.2mm;max-width:168mm}
+.model-sheet .offer .t2{position:relative;font-size:9.8pt;font-weight:600;line-height:1.33;margin-top:1.3mm;max-width:166mm;color:rgba(255,255,255,.93)}
+.model-sheet .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:2.6mm;margin-top:2.2mm}
+.model-sheet .kcard{--c:#0C6470;--tint:#E6F2F4;background:#fff;border:.28mm solid #DFE7EE;border-radius:2.8mm;padding:2.2mm 3.1mm 1.9mm;position:relative;box-shadow:0 .7mm 1.8mm rgba(10,27,46,.07);overflow:hidden}
+.model-sheet .kcard::before{content:"";position:absolute;left:0;right:0;top:0;height:.9mm;background:var(--c)}
+.model-sheet .khead{display:flex;align-items:center;gap:1.5mm}
+.model-sheet .kico{width:5mm;height:5mm;border-radius:1.5mm;background:var(--tint);color:var(--c);display:flex;align-items:center;justify-content:center}
+.model-sheet .kico svg{width:3.2mm;height:3.2mm}
+.model-sheet .klab{font-size:6.8pt;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:#5C6B7C}
+.model-sheet .kv{font-size:16.4pt;font-weight:800;color:#0A1B2E;letter-spacing:-.015em;line-height:1.05;margin-top:1.5mm}
+.model-sheet .ks{font-size:6.8pt;color:#7C8B9B;margin-top:.5mm;line-height:1.3}
+.model-sheet .h3{font-size:10.9pt;font-weight:800;color:#0A1B2E;margin-top:2.4mm;letter-spacing:-.01em;display:flex;align-items:center;gap:1.8mm}
+.model-sheet .h3::before{content:"";width:1.1mm;height:3.6mm;border-radius:.6mm;background:#DB1663;display:inline-block}
+.model-sheet .tblwrap{margin-top:1.5mm;border-radius:2.8mm;overflow:hidden;border:.28mm solid #DCE4EB}
+.model-sheet table.calc{width:100%;border-collapse:collapse;font-size:8.7pt;background:#fff}
+.model-sheet .calc th{background:#0A1B2E;color:#fff;font-size:7pt;letter-spacing:.06em;text-transform:uppercase;font-weight:700;padding:1.6mm 2.4mm;text-align:left}
+.model-sheet .calc th.r{text-align:right}
+.model-sheet .calc th .dot{display:inline-block;width:1.8mm;height:1.8mm;border-radius:50%;margin-right:1.4mm;vertical-align:middle}
+.model-sheet .calc td{padding:.6mm 2.4mm;border-bottom:.22mm solid #E7EDF2;vertical-align:middle;color:#2A3E52}
+.model-sheet .calc td.r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.model-sheet .calc tbody tr:nth-child(even) td{background:#F8FAFC}
+.model-sheet .calc tr.season td{background:#F1F5FA !important;color:#5C6B7C;font-size:8.1pt}
+.model-sheet .calc tr.season td.ctr{text-align:center}
+.model-sheet .calc tr.hi td{background:#FDF0F5 !important;font-weight:800;color:#0A1B2E;border-top:.3mm solid #F3C3D3;border-bottom:.3mm solid #F3C3D3}
+.model-sheet .calc tr.hi td.r{color:#C71C57}
+.model-sheet .calc tr.hi td:first-child{box-shadow:inset 1.2mm 0 0 #DB1663}
+.model-sheet .calc tr.last td{background:#0A1B2E !important;color:#fff;border-bottom:none;padding-top:1.2mm;padding-bottom:1.1mm}
+.model-sheet .calc tr.last td:first-child{font-size:8.7pt;font-weight:700}
+.model-sheet .calc tr.last .big{display:block;font-size:13.6pt;font-weight:800;line-height:1;color:#fff}
+.model-sheet .calc tr.last .det{display:block;font-size:6.5pt;font-weight:500;color:rgba(255,255,255,.55);margin-top:.4mm}
+.model-sheet .pkgs{display:grid;grid-template-columns:1fr 1fr;gap:3.6mm;margin-top:1.4mm}
+.model-sheet .pkg{position:relative;overflow:hidden;border:.28mm solid #DCE4EB;border-radius:2.8mm;padding:2.3mm 3.6mm 1.8mm;background:#fff;box-shadow:0 .6mm 1.6mm rgba(10,27,46,.05)}
+.model-sheet .pkg .ghost{position:absolute;right:3mm;top:-1.6mm;font-size:30pt;font-weight:800;color:#EEF3F7;line-height:1;letter-spacing:-.04em}
+.model-sheet .pkg h4{position:relative;font-size:10.6pt;font-weight:800;color:#0A1B2E}
+.model-sheet .pkg .cap{font-size:6.2pt;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#8A97A5;margin-top:.4mm}
+.model-sheet .prow{position:relative;display:flex;align-items:center;gap:1.5mm;padding:.8mm 0;border-top:.22mm solid #E9EEF3;font-size:7.8pt}
+.model-sheet .prow .pnm{display:flex;align-items:center;gap:1.3mm;font-weight:700;color:#2A3E52;white-space:nowrap}
+.model-sheet .prow .pnm i{display:inline-block;width:1.7mm;height:1.7mm;border-radius:50%}
+.model-sheet .prow .pvals{margin-left:auto;white-space:nowrap;color:#5C6B7C}
+.model-sheet .prow .pvals b{color:#0A1B2E;font-weight:800}
+.model-sheet .prow .arr{color:#A3B0BD;margin:0 .6mm}
+.model-sheet .prow .pic{font-weight:700;color:#0A1B2E}
+.model-sheet .incs{display:grid;grid-template-columns:repeat(4,1fr);gap:2.6mm;margin-top:1.6mm}
+.model-sheet .inc{display:flex;align-items:center;gap:2mm;border:.28mm solid #DFE7EE;border-radius:2.6mm;padding:1.7mm 2.6mm;background:linear-gradient(180deg,#FBFDFE 0%,#F3F8FB 100%)}
+.model-sheet .inc .ic{flex:0 0 6.4mm;width:6.4mm;height:6.4mm;border-radius:1.9mm;background:#E6F2F4;color:#0C6470;display:flex;align-items:center;justify-content:center}
+.model-sheet .inc .ic svg{width:3.8mm;height:3.8mm}
+.model-sheet .inc b{display:block;font-size:8.3pt;color:#0A1B2E;line-height:1.2}
+.model-sheet .inc p{font-size:6.7pt;line-height:1.25;color:#5C6B7C;margin-top:.5mm}
+.model-sheet .inc.hot{background:linear-gradient(180deg,#FFF7FA 0%,#FDF0F5 100%);border-color:#F3C3D3}
+.model-sheet .inc.hot .ic{background:#FCE1EA;color:#C71C57}
+.model-sheet .pktbl{width:100%;border-collapse:collapse;font-size:8.6pt;background:#fff}
+.model-sheet .pktbl th{background:#0A1B2E;color:#fff;font-size:7pt;letter-spacing:.06em;text-transform:uppercase;font-weight:700;padding:1.45mm 2.4mm;text-align:left}
+.model-sheet .pktbl th.r{text-align:right}
+.model-sheet .pktbl td{padding:.62mm 2.4mm;border-bottom:.22mm solid #E7EDF2;text-align:right;vertical-align:middle}
+.model-sheet .pktbl td:first-child{text-align:left;font-weight:700;color:#0A1B2E;white-space:nowrap}
+.model-sheet .pktbl tr:last-child td{border-bottom:none}
+.model-sheet .pktbl .cell b{display:block;font-size:9.2pt;font-weight:800;color:#0A1B2E;line-height:1.15}
+.model-sheet .pktbl .cell .dinc{display:block;font-size:7.2pt;font-weight:800;color:#C71C57;margin-top:.35mm;line-height:1.25;white-space:nowrap}
+.model-sheet .pktbl .cell .pbd{display:inline-block;font-size:6.9pt;font-weight:700;color:#1F6B2C;background:#E6F3E9;border-radius:1.2mm;padding:.15mm 1.2mm;margin-top:.45mm;line-height:1.25}
+.model-sheet .pdot{display:inline-block;width:1.8mm;height:1.8mm;border-radius:50%;margin-right:1.4mm;vertical-align:middle}
+
+/* --- встроенный лист: тот же дизайн, что в PDF, но в потоке страницы --- */
+.model-embed { overflow-x: auto; overflow-y: hidden; }
+.model-sheet { position: relative; width: 210mm; height: auto; min-height: 0; overflow: visible;
+  padding: 5mm 0 3mm; background: transparent; margin: 0 auto; page-break-after: auto;
+  transform-origin: top left; }
+.model-sheet::before { content: ""; position: absolute; left: 0; top: 0; right: 0; height: 1.8mm;
+  background: linear-gradient(90deg, #0A1B2E 0%, #0C6470 55%, #DB1663 100%); border-radius: 2px; }
+.model-sheet .small { font-size: 7.7pt; color: #6B7B8C; line-height: 1.45; }
+.model-actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px; margin-top: 34px; }
+@media (max-width: 640px) { .model-actions .btn { width: 100%; } }
+
+  </style>
+<!-- Yandex.Metrika counter -->
+<script>
+  (function (m, e, t, r, i, k, a) {
+    m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+    m[i].l = 1 * new Date();
+    for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) { return; } }
+    k = e.createElement(t); a = e.getElementsByTagName(t)[0]; k.async = 1; k.src = r; a.parentNode.insertBefore(k, a);
+  })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+  ym(104832460, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: true, webvisor: true });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/104832460" style="position:absolute; left:-9999px;" alt=""></div></noscript>
+<!-- /Yandex.Metrika counter -->
+<script src="../assets/js/track.js" defer></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="container-x flex items-center gap-6 py-3">
+    <a href="../" class="flex items-center gap-2 shrink-0" aria-label="FCampers — на главную">
+      <img src="../assets/img/logo.png" alt="FCampers" class="h-8 w-auto" width="840" height="188">
+    </a>
+    <nav class="hidden xl:flex items-center gap-4 2xl:gap-6 ml-2" aria-label="Основная навигация">
+      <a class="nav-link" href="../#series">Серии</a>
+      <a class="nav-link" href="../nalichie/">Прицепы в наличии</a>
+      <a class="nav-link text-primary" href="./">Арендный бизнес</a>
+      <a class="nav-link" href="../#features">Преимущества</a>
+      <a class="nav-link" href="../#steps">Как заказать</a>
+      <a class="nav-link" href="../#gallery">Галерея</a>
+      <a class="nav-link" href="../#faq">Вопросы</a>
+      <a class="nav-link" href="../#lead">Контакты</a>
+    </nav>
+    <div class="ml-auto flex items-center gap-3">
+      <a class="hidden 2xl:block text-sm font-semibold text-navy whitespace-nowrap" href="tel:+74996382405">+7 (499) 638-24-05</a>
+      <a class="btn btn-primary btn-sm rounded-xl hidden sm:inline-flex" href="../configurator/">
+        <span class="hidden sm:inline">Собрать конфигурацию</span>
+        <span class="sm:hidden">Конфигуратор</span>
+      </a>
+      <button id="burger" class="btn btn-ghost btn-sm xl:hidden" aria-label="Меню" aria-expanded="false" aria-controls="mobileMenu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobileMenu" class="mobile-menu xl:hidden border-t border-base-300 bg-white" hidden>
+    <nav class="container-x py-4 grid gap-2" aria-label="Мобильная навигация">
+      <a class="py-2 font-semibold" href="../#series">Серии</a>
+      <a class="py-2 font-semibold" href="../nalichie/">Прицепы в наличии</a>
+      <a class="py-2 font-semibold text-primary" href="./">Арендный бизнес</a>
+      <a class="py-2 font-semibold" href="../#features">Преимущества</a>
+      <a class="py-2 font-semibold" href="../#steps">Как заказать</a>
+      <a class="py-2 font-semibold" href="../#gallery">Галерея</a>
+      <a class="py-2 font-semibold" href="../#faq">Вопросы</a>
+      <a class="py-2 font-semibold" href="../#lead">Контакты</a>
+      <a class="btn btn-primary mt-2" href="../configurator/">Собрать конфигурацию</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero-dark">
+    <div class="container-x py-12 lg:py-16">
+      <nav class="text-sm text-white/60 mb-6" aria-label="Хлебные крошки">
+        <a class="link link-hover" href="../">Главная</a> /
+        <span class="text-white/85 font-semibold">Арендный бизнес</span>
+      </nav>
+      <span class="eyebrow text-white/70">Инвестиционное предложение · FCampers</span>
+      <h1 class="h1-fluid mt-4 font-extrabold tracking-tight max-w-4xl">Арендный бизнес</h1>
+      <p class="mt-5 text-white/80 text-lg max-w-2xl">
+        Готовое инвестиционное предложение для запуска аренды прицепов-кемперов: три точки входа, подробный расчёт, примеры для 2, 4 и 6 прицепов и калькулятор под ваш парк.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a class="btn btn-primary btn-lg rounded-xl" href="../assets/docs/fcampers-arenda-model-2026-12.pdf" target="_blank" rel="noopener">Скачать модель (PDF)</a>
+        <a class="btn btn-outline btn-lg rounded-xl text-white border-white/40 hover:bg-white hover:text-navy" href="#calc">Посчитать в калькуляторе</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- МОДЕЛЬ АРЕНДНОГО БИЗНЕСА — встроена в тело раздела (тот же дизайн, что в PDF) -->
+  <section class="section" id="model">
+    <div class="container-x">
+      <div class="model-embed" id="modelEmbed">
+        <div class="model-sheet" id="modelSheet">
+
+<h2 class="h1">Модель арендного <em>бизнеса</em></h2>
+  <p class="lead">Аренда прицепов-кемперов — готовое инвестиционное предложение: вы инвестируете в парк, а FCampers производит прицепы, сдаёт их в аренду и обслуживает.</p>
+
+  <div class="offer">
+    <div class="k">Мы предлагаем</div>
+    <div class="t">Компания FCampers предлагает готовое решение по организации бизнеса в сфере аренды прицепов-кемперов.</div>
+    <div class="t2">Мы предлагаем различные варианты сотрудничества: от консалтинга и производства прицепов до организации арендного бизнеса под ключ и управления арендным парком.</div>
+  </div>
+
+  <div class="kpis">
+    <div class="kcard" style="--c:#0C6470;--tint:#E6F2F4"><div class="khead"><span class="kico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg></span><span class="klab">сезон аренды</span></div><div class="kv">6 месяцев</div><div class="ks">апрель — сентябрь · 24 недели</div></div>
+    <div class="kcard" style="--c:#0A1B2E;--tint:#E9EEF4"><div class="khead"><span class="kico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></svg></span><span class="klab">цена прицепа</span></div><div class="kv">от 1,8 млн ₽</div><div class="ks">1 прицеп 300 · эконом</div></div>
+    <div class="kcard" style="--c:#DB1663;--tint:#FCE7EE"><div class="khead"><span class="kico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18"/><circle cx="16.5" cy="14.5" r="1" fill="currentColor"/></svg></span><span class="klab">инвестиции</span></div><div class="kv">от 3,6 млн ₽</div><div class="ks">2 прицепа · 300 · эконом</div></div>
+    <div class="kcard" style="--c:#2E7D32;--tint:#E8F3EA"><div class="khead"><span class="kico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="klab">окупаемость</span></div><div class="kv">от 2,4 года</div><div class="ks">точка входа 360 · оптимум</div></div>
+  </div>
+
+  <h3 class="h3">Точки входа — подробный расчёт на один прицеп</h3>
+  <div class="tblwrap">
+  <table class="calc">
+    <thead><tr>
+      <th style="width:34%">Показатель</th>
+      <th class="r" style="width:22%"><span class="dot" style="background:#3FB3C2"></span>300 · эконом</th>
+      <th class="r" style="width:22%"><span class="dot" style="background:#E4AD4B"></span>330 · классик</th>
+      <th class="r" style="width:22%"><span class="dot" style="background:#F0699A"></span>360 · оптимум</th>
+    </tr></thead>
+    <tbody><tr><td>Цена прицепа</td><td class="r"><b>1 800 000 ₽</b></td><td class="r"><b>2 000 000 ₽</b></td><td class="r"><b>2 250 000 ₽</b></td></tr><tr><td>Аренда, ₽/сутки</td><td class="r"><b>6 000 ₽</b></td><td class="r"><b>8 000 ₽</b></td><td class="r"><b>10 000 ₽</b></td></tr><tr class="season"><td>Сезон</td><td colspan="3" class="ctr">168 дней · 24 недели · апрель — сентябрь</td></tr><tr><td>Выручка при 100 % загрузке</td><td class="r">1 008 000 ₽</td><td class="r">1 344 000 ₽</td><td class="r">1 680 000 ₽</td></tr><tr><td>Выручка при загрузке 80 %</td><td class="r">806 400 ₽</td><td class="r">1 075 200 ₽</td><td class="r">1 344 000 ₽</td></tr><tr><td>Расходы на управление арендным парком (30 %)</td><td class="r">−241 920 ₽</td><td class="r">−322 560 ₽</td><td class="r">−403 200 ₽</td></tr><tr class="hi"><td>Доход в сезон</td><td class="r">564 480 ₽</td><td class="r">752 640 ₽</td><td class="r">940 800 ₽</td></tr><tr><td>Доход в месяц (в среднем)</td><td class="r">94 080 ₽</td><td class="r">125 440 ₽</td><td class="r">156 800 ₽</td></tr><tr class="last"><td>Окупаемость: цена / доход в сезон</td><td class="r"><span class="big">3,2 года</span><span class="det">1 800 000 / 564 480</span></td><td class="r"><span class="big">2,7 года</span><span class="det">2 000 000 / 752 640</span></td><td class="r"><span class="big">2,4 года</span><span class="det">2 250 000 / 940 800</span></td></tr></tbody>
+  </table>
+  </div>
+
+  <h3 class="h3">Пример расчёта в зависимости от количества и стоимости прицепов</h3>
+  <div class="tblwrap">
+  <table class="pktbl">
+    <thead><tr>
+      <th style="width:28%">Точка входа</th>
+      <th class="r" style="width:24%">2 прицепа</th>
+      <th class="r" style="width:24%">4 прицепа</th>
+      <th class="r" style="width:24%">6 прицепов</th>
+    </tr></thead>
+    <tbody><tr><td><i class="pdot" style="background:#0C6470"></i>300 · эконом</td><td><div class="cell"><b>3 600 000 ₽</b><span class="dinc">доход в сезон — 1 128 960 ₽</span><span class="pbd">срок окупаемости — 3,2 года</span></div></td><td><div class="cell"><b>7 200 000 ₽</b><span class="dinc">доход в сезон — 2 257 920 ₽</span><span class="pbd">срок окупаемости — 3,2 года</span></div></td><td><div class="cell"><b>10 800 000 ₽</b><span class="dinc">доход в сезон — 3 386 880 ₽</span><span class="pbd">срок окупаемости — 3,2 года</span></div></td></tr><tr><td><i class="pdot" style="background:#B7791F"></i>330 · классик</td><td><div class="cell"><b>4 000 000 ₽</b><span class="dinc">доход в сезон — 1 505 280 ₽</span><span class="pbd">срок окупаемости — 2,7 года</span></div></td><td><div class="cell"><b>8 000 000 ₽</b><span class="dinc">доход в сезон — 3 010 560 ₽</span><span class="pbd">срок окупаемости — 2,7 года</span></div></td><td><div class="cell"><b>12 000 000 ₽</b><span class="dinc">доход в сезон — 4 515 840 ₽</span><span class="pbd">срок окупаемости — 2,7 года</span></div></td></tr><tr><td><i class="pdot" style="background:#C71C57"></i>360 · оптимум</td><td><div class="cell"><b>4 500 000 ₽</b><span class="dinc">доход в сезон — 1 881 600 ₽</span><span class="pbd">срок окупаемости — 2,4 года</span></div></td><td><div class="cell"><b>9 000 000 ₽</b><span class="dinc">доход в сезон — 3 763 200 ₽</span><span class="pbd">срок окупаемости — 2,4 года</span></div></td><td><div class="cell"><b>13 500 000 ₽</b><span class="dinc">доход в сезон — 5 644 800 ₽</span><span class="pbd">срок окупаемости — 2,4 года</span></div></td></tr></tbody>
+  </table>
+  </div>
+
+  <h3 class="h3" style="margin-top:3.6mm">Что входит в готовое решение</h3>
+  <div class="incs">
+    <div class="inc hot"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7" width="14.5" height="9" rx="1.6"/><path d="M17 10h3l1.5 3v3h-4.5"/><circle cx="7" cy="18" r="2"/><circle cx="15" cy="18" r="2"/></svg></div><div><b>Прицеп-кемпер</b><p>от 1,8 млн ₽ · 3 точки входа</p></div></div>
+    <div class="inc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.8 12.2 9.2-9.2 2 2-2 2 1.5 1.5-2 2L18 9l-2 2"/></svg></div><div><b>Сдача в аренду</b><p>сайт, реклама, заявки, договор</p></div></div>
+    <div class="inc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div><div><b>Обслуживание</b><p>ТО, мойка, ремонт, хранение</p></div></div>
+    <div class="inc"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg></div><div><b>Запуск</b><p>консультация, тарифы, сопровождение</p></div></div>
+  </div>
+
+  <p class="small" style="margin-top:2.4mm"><b style="color:#0A1B2E">Как считали.</b> Сезон 168 дней, загрузка 80 %, расходы на управление арендным парком 30 %. Доход в сезон = аренда × 168 × 80 % × 70 %; окупаемость = цена / доход в сезон (до десятых). Расчёт предварительный, не является публичной офертой.</p>
+
+        </div>
+      </div>
+      <div class="model-actions">
+        <a class="btn btn-primary btn-lg rounded-xl" href="../assets/docs/fcampers-arenda-model-2026-12.pdf" target="_blank" rel="noopener">Скачать модель в PDF</a>
+        <a class="btn btn-outline btn-lg rounded-xl" href="#calc">Рассчитать на калькуляторе</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- КАЛЬКУЛЯТОР -->
+  <section id="calc" class="section bg-sand">
+    <div class="container-x">
+      <div class="max-w-2xl">
+        <span class="eyebrow">Калькулятор</span>
+        <h2 class="section-title mt-2">Посчитайте под свой парк</h2>
+        <p class="text-muted mt-3">Меняйте количество прицепов, ставку, длину сезона, загрузку и расходы на управление парком — расчёт обновляется сразу. По умолчанию — пакет 2 прицепа 300 · эконом.</p>
+      </div>
+      <div class="calc mt-8">
+        <div class="calc-grid">
+          <div>
+            <div class="calc-row">
+              <div class="calc-row__head"><label for="cCount">Прицепов в парке</label><output class="calc-row__val" id="cCountV">2</output></div>
+              <input id="cCount" type="range" min="2" max="12" step="1" value="2" aria-label="Количество прицепов">
+            </div>
+            <div class="calc-row">
+              <div class="calc-row__head"><label for="cRate">Аренда за прицеп, ₽ в день</label><output class="calc-row__val" id="cRateV">6 000 ₽</output></div>
+              <input id="cRate" type="range" min="4000" max="15000" step="500" value="6000" aria-label="Ставка аренды в день">
+            </div>
+            <div class="calc-row">
+              <div class="calc-row__head"><label for="cMonths">Сезон, месяцев</label><output class="calc-row__val" id="cMonthsV">6</output></div>
+              <input id="cMonths" type="range" min="3" max="9" step="1" value="6" aria-label="Длительность сезона в месяцах">
+            </div>
+            <div class="calc-row">
+              <div class="calc-row__head"><label for="cLoad">Средняя загрузка, %</label><output class="calc-row__val" id="cLoadV">80%</output></div>
+              <input id="cLoad" type="range" min="30" max="100" step="5" value="80" aria-label="Средняя загрузка парка">
+            </div>
+            <div class="calc-row">
+              <div class="calc-row__head"><label for="cBrok">Расходы на управление парком, %</label><output class="calc-row__val" id="cBrokV">30%</output></div>
+              <input id="cBrok" type="range" min="0" max="30" step="5" value="30" aria-label="Расходы на управление арендным парком">
+            </div>
+            <div class="calc-row">
+              <div class="calc-row__head"><label for="cPrice">Цена прицепа, ₽</label><output class="calc-row__val" id="cPriceV">1 800 000 ₽</output></div>
+              <input id="cPrice" type="range" min="1800000" max="2250000" step="50000" value="1800000" aria-label="Цена прицепа">
+            </div>
+          </div>
+          <div class="calc-out" aria-live="polite">
+            <div class="calc-out__label">Доход в сезон</div>
+            <div class="calc-out__big" id="outIncome">1 128 960 ₽</div>
+            <div class="mt-5">
+              <div class="calc-out__row"><span>Выручка при 100% загрузке</span><span id="outGross">2 016 000 ₽</span></div>
+              <div class="calc-out__row"><span>Выручка с учётом загрузки</span><span id="outLoaded">1 612 800 ₽</span></div>
+              <div class="calc-out__row"><span>Инвестиции в парк</span><span id="outInvest">3 600 000 ₽</span></div>
+              <div class="calc-out__row"><span>Срок окупаемости</span><span id="outPayback">3,2 года</span></div>
+              <div class="calc-out__row"><span>Дисконтированный срок</span><span id="outDisc">3,8 года</span></div>
+            </div>
+            <div class="calc-scale">
+              <div class="flex justify-between text-xs text-white/50"><span>0 лет</span><span>5 лет</span></div>
+              <div class="calc-scale__track mt-2"><div class="calc-scale__fill" id="outScale"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="legal-note mt-6">Расчёт предварительный и основан на средних рыночных ставках аренды и плановой загрузке. Фактический результат зависит от региона, сезона, спроса и условий площадки. Информация на сайте не является публичной офертой или гарантией дохода.</p>
+    </div>
+  </section>
+
+  <!-- ПАРТНЁРЫ -->
+  <section class="section" id="partners">
+    <div class="container-x">
+      <div class="max-w-2xl">
+        <span class="eyebrow">Партнёры</span>
+        <h2 class="section-title mt-2">Наши партнёры</h2>
+        <p class="text-muted mt-3">Компании, которые продают и сдают караваны в аренду.</p>
+      </div>
+      <div class="partner-card mt-8">
+        <div class="partner-logo">
+          <img src="../assets/img/partners/putnik-logo.webp" alt="Проект «Путник» — логотип" width="700" height="286">
+        </div>
+        <div>
+          <div class="flex flex-wrap items-center gap-x-3 gap-y-2">
+            <h3>Проект «Путник»</h3>
+            <span class="partner-tag">Продажа и аренда</span>
+          </div>
+          <p class="partner-desc">Продажа и аренда караванов и автодомов.</p>
+          <div class="partner-contacts">
+            <a href="tel:+79253513221">+7 925 351-32-21</a>
+            <a href="https://putnik-campers.ru/" target="_blank" rel="noopener">putnik-campers.ru</a>
+            <a href="mailto:putnik-campers@yandex.ru">putnik-campers@yandex.ru</a>
+          </div>
+          <address>ТЦ «Формула Х», 27 км МКАД, 142715, Московская область, Ленинский р-н, д. Ближние Прудищи, владение 1, строение 1</address>
+          <a class="partner-maps" href="https://yandex.ru/maps/org/formula_x/1711570229/" target="_blank" rel="noopener">Посмотреть на Яндекс Картах →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="container-x py-12 grid md:grid-cols-[1.2fr_0.8fr_0.8fr] gap-8">
+    <div>
+      <img src="../assets/img/logo-white.png" alt="FCampers" class="h-8 w-auto" width="840" height="188">
+      <p class="text-sm mt-4 max-w-sm">Автодома и караваны в наличии и под заказ. Собственное производство полного цикла и индивидуальная комплектация, онлайн-конфигуратор.</p>
+    </div>
+    <div class="text-sm">
+      <div class="font-bold text-white mb-3">Реквизиты</div>
+      <p>ООО «Семейные кемперы»</p>
+      <p>ИНН 5024254758</p>
+      <p>КПП 502401001</p>
+      <p>ОГРН 1255000067574</p>
+      <p class="mt-2">Московская обл., г. Красногорск,<br>Оптический пр., 8А</p>
+    </div>
+    <div class="text-sm">
+      <div class="font-bold text-white mb-3">Контакты и документы</div>
+      <p><a href="tel:+74996382405">+7 (499) 638-24-05</a></p>
+      <p><a href="mailto:familycampers@ya.ru">familycampers@ya.ru</a></p>
+      <p class="mt-3"><a href="../politika/">Политика обработки персональных данных</a></p>
+      <p><a href="../soglasie/">Согласие на обработку персональных данных</a></p>
+      <p><a href="../usloviya/">Условия заказа и доставка</a></p>
+      <p class="mt-3"><a href="../configurator/">Конфигуратор</a></p>
+      <p><a href="./">Арендный бизнес</a></p>
+    </div>
+  </div>
+  <div class="border-t border-white/10">
+    <div class="container-x py-5 flex flex-col sm:flex-row gap-3 sm:items-center sm:justify-between text-xs text-white/50">
+      <p>© <span data-year>2026</span> FCampers. Все права защищены.</p>
+      <p>Информация на сайте не является публичной офертой.</p>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="../assets/build/app.js?v=ec527d34"></script>
+<script>
+  // встроенный лист: масштабируем 210-мм макет под ширину контейнера
+  (function () {
+    var embed = document.getElementById("modelEmbed");
+    var sheet = document.getElementById("modelSheet");
+    if (!embed || !sheet) return;
+    var BASE = 793.7; // 210mm в CSS px
+    function fit() {
+      var w = embed.clientWidth;
+      var z = w / BASE;
+      if (z < 0.62) z = 0.62; // на узких экранах — горизонтальная прокрутка листа
+      sheet.style.zoom = z;
+    }
+    fit();
+    window.addEventListener("resize", fit);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+  })();
+</script>
+<script>
+  (function () {
+    var fmt = new Intl.NumberFormat("ru-RU");
+    function years(v) { return v.toFixed(1).replace(".", ",") + (v >= 5 ? " лет" : v >= 2 && v < 5 ? " года" : " года"); }
+    var els = {
+      count: document.getElementById("cCount"),
+      rate: document.getElementById("cRate"),
+      months: document.getElementById("cMonths"),
+      load: document.getElementById("cLoad"),
+      brok: document.getElementById("cBrok"),
+      price: document.getElementById("cPrice")
+    };
+    var out = {
+      income: document.getElementById("outIncome"),
+      gross: document.getElementById("outGross"),
+      loaded: document.getElementById("outLoaded"),
+      invest: document.getElementById("outInvest"),
+      payback: document.getElementById("outPayback"),
+      disc: document.getElementById("outDisc"),
+      scale: document.getElementById("outScale")
+    };
+    function calc() {
+      var n = +els.count.value, rate = +els.rate.value, months = +els.months.value;
+      var load = +els.load.value, brok = +els.brok.value, price = +els.price.value;
+      var weeks = months * 4;
+      var gross = n * rate * 7 * weeks;
+      var loaded = gross * load / 100;
+      var income = loaded * (1 - brok / 100);
+      var invest = n * price;
+      var payback = income > 0 ? invest / income : 0;
+      var disc = payback * 1.2;
+      document.getElementById("cCountV").textContent = n;
+      document.getElementById("cRateV").textContent = fmt.format(rate) + " ₽";
+      document.getElementById("cMonthsV").textContent = months;
+      document.getElementById("cLoadV").textContent = load + "%";
+      document.getElementById("cBrokV").textContent = brok + "%";
+      document.getElementById("cPriceV").textContent = fmt.format(price) + " ₽";
+      out.income.textContent = fmt.format(Math.round(income)) + " ₽";
+      out.gross.textContent = fmt.format(Math.round(gross)) + " ₽";
+      out.loaded.textContent = fmt.format(Math.round(loaded)) + " ₽";
+      out.invest.textContent = fmt.format(Math.round(invest)) + " ₽";
+      out.payback.textContent = years(payback);
+      out.disc.textContent = years(disc);
+      out.scale.style.width = Math.max(4, Math.min(100, payback / 5 * 100)) + "%";
+    }
+    Object.keys(els).forEach(function (k) { els[k].addEventListener("input", calc); });
+    calc();
+  })();
+</script>
+</body>
+</html>
