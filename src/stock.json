@@ -1,6 +1,6 @@
 [
   {
-    "num": "01 / 04",
+    "num": "01 / 03",
     "name": "FC 360",
     "status": "Комиссионный",
     "price": "1 999 000 ₽",
@@ -10,17 +10,7 @@
     "year": "2026"
   },
   {
-    "num": "02 / 04",
-    "name": "FC 360",
-    "status": "Комиссионный",
-    "price": "1 950 000 ₽",
-    "href": "https://familycampers.ru/fc360-komission/",
-    "img": "assets/img/stock/stock-3-2.webp",
-    "alt": "FC 360 Комиссионный",
-    "year": "2025"
-  },
-  {
-    "num": "03 / 04",
+    "num": "02 / 03",
     "name": "FC 360",
     "status": "Новый",
     "price": "1 900 000 ₽",
@@ -30,7 +20,7 @@
     "year": "2026"
   },
   {
-    "num": "04 / 04",
+    "num": "03 / 03",
     "name": "FC 360",
     "status": "Новый",
     "price": "1 950 000 ₽",
